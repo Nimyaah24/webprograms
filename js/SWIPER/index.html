@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>swiper</title>
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- swiper cdn -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <!-- Slider main container -->
+    <div class="swiper">
+
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+
+            <!-- Slides -->
+            <div class="swiper-slide"
+                style="background-image: url(./pic/161912.jpg); background-position: center; background-repeat: no-repeat; background-size: cover;">
+            </div>
+            <div class="swiper-slide"
+                style="background-image: url(./pic/gallery-1.jpg); background-position: center; background-repeat: no-repeat; background-size: cover;">
+            </div>
+            <div class="swiper-slide"
+                style="background-image: url(./pic/gallery-2.jpg); background-position: center; background-repeat: no-repeat; background-size: cover; ">
+            </div>
+            
+        </div>
+        <!-- If we need pagination -->
+        <div class="swiper-pagination"></div>
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev" style="color: rgb(73, 50, 50); "></div>
+        <div class="swiper-button-next" style="color: rgb(73, 50, 50); "></div>
+
+        <!-- If we need scrollbar -->
+        <div class="swiper-scrollbar"></div>
+    </div>
+
+    <!-- script -->
+    <!-- first cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- second cdn -->
+    <script type="module">
+        import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.mjs'
+    </script>
+
+    <!-- external file -->
+    <script src="script.js"></script>
+</body>
+
+</html>

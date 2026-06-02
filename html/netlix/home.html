@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <!-- fav icon -->
+    <link rel="icon" href="https://i.pinimg.com/originals/8b/51/4d/8b514d341909dca0c6bbb9d20d742dab.png">
+    <title>Netflix</title>
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Bungee&display=swap" rel="stylesheet">
+
+    <!-- font aw -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- style -->
+    <style>
+        /* universal */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* navbar */
+        .nav {
+            background-image: url("https://wallpapers.com/images/hd/netflix-background-gs7hjuwvv2g0e9fj.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            height: 100vh;
+
+        }
+
+        .content h1 {
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            margin-top: -480px;
+        }
+
+        .content h3 {
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        input[type="text"] {
+            color: white;
+
+        }
+
+        .image img {
+            width: 150px;
+            height: 250px;
+            border-radius: 10px;
+        }
+
+        .image {
+
+            /* padding: 50px; */
+            margin-top: 50p;
+            display: flex;
+            gap: 20px;
+            background-color: black;
+        }
+
+        .grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr 1fr;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+
+        }
+
+        .card {
+            border: 2px solid rgb(65, 6, 19);
+            background-color: rgb(65, 6, 19);
+            background: linear-gradient(to right, rgb(113, 12, 12), #010101);
+            height: 150px;
+        }
+        @media screen and (max-width:1000px){
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+  
+    <!-- nav -->
+    <nav>
+
+        <div class="nav" style="display: flex; justify-content: space-between;  padding: 30px;">
+
+            <h3 style=" font-family: 'Bungee', sans-serif; font-size: 25px; color: rgb(199, 9, 9); margin-top: 10px; ">
+                <a href="/netlix/home.html"
+                    style="color: rgb(199, 9, 9); text-decoration: none; text-shadow: 2px 2px 10px rgb(19, 18, 18);">
+                    NETFLIX</a>
+            </h3>
+
+            <!-- search -->
+            <!-- <div>
+                <input id="input" type="text" placeholder="search" style="height: 20px; margin-top: 10px; ">
+                <span style="margin-left: -25px;"><i class="fa-solid fa-magnifying-glass"></i></span>
+            </div> -->
+
+            <button
+                style="height: 30px; margin-top: 10px; background-color: rgb(156, 19, 19) ;  border-radius: 5px; border: none; padding: 5px; font-size: small;"><a
+                    href="/netlix/sign.html" style="text-decoration: none; color: white;"> Sign
+                    In</a> </button>
+
+            <!-- content -->
+        </div>
+
+        <div class="content">
+            <h1 style="font-size: 40px;" style="text-shadow: 2px 2px 15px rgb(19, 18, 18);">Unlimited movies, shows,
+                <span style="text-shadow: 2px 2px 10px rgb(19, 18, 18);">
+                    and more
+                </span>
+            </h1>
+
+            <h3 style="color: rgb(221, 221, 217); text-shadow: 2px 2px 10px rgb(19, 18, 18);">Starts at ₹149. Cancel at
+                any time.</h3>
+            <br>
+            <h3 style="color: rgb(202, 202, 201); text-shadow: 2px 2px 10px rgb(19, 18, 18);">Ready to watch? Enter your
+                email to create or restart your
+                membership.</h3>
+
+            <br>
+
+            <!-- search -->
+            <div style="text-align: center; align-items: center; text-shadow: 2px 2px 10px rgb(19, 18, 18);">
+                <input id="input" type="text" placeholder="Email Address"
+                    style="height: 30px; background-color: transparent; border-color: rgb(191, 188, 188); border-radius: 5px; text-shadow: 2px 2px 10px rgb(19, 18, 18);">
+
+                <!-- get start -->
+                <button class="button"
+                    style="height: 35px; margin-top: 10px; background-color: rgb(156, 19, 19) ; color: white; border-radius: 5px; border: none; padding: 5px;cursor: pointer; text-shadow: 2px 2px 10px rgb(19, 18, 18);">Get
+                    Start </button>
+            </div>
+        </div>
+        <div>
+
+        </div>
+    </nav>
+
+    <!-- about -->
+    <div>
+
+        <h2 style=" color: black;  background-color: black; margin-top: 250px; ">
+            <span style="margin-left: 70px; ">Trending Now</span>
+        </h2>
+        <h2 style=" color: black;  background-color: black;">
+            <span style="margin-left: 70px;">Trending Now</span>
+        </h2>
+        <h2 style=" color: rgb(215, 203, 203);  background-color: black;">
+            <span style="margin-left: 80px;">Trending Now</span>
+        </h2>
+        <h2 style=" color: black;  background-color: black;">
+            <span style="margin-left: 70px;">Trending Now</span>
+        </h2>
+        <div class="image">
+
+            <div style="margin-left: 80px;"> <a
+                    href="https://www.netflix.com/signup?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22REGISTRATION_CONTEXT%22%2C%22clcsSessionId%22%3A%22d6fb7d8b-572d-40d9-91e4-005261c982cf%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22signupSimplicity%22%7D%7D%7D">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/Dhurandhar_Poster-a9676ae0-5a61-11f0-b109-2d6716fa40ab.jpg?format=webp"
+                        alt="nothing"> </a>
+            </div>
+
+            <div>
+                <a
+                    href="https://www.netflix.com/signup?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22REGISTRATION_CONTEXT%22%2C%22clcsSessionId%22%3A%22d6fb7d8b-572d-40d9-91e4-005261c982cf%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22signupSimplicity%22%7D%7D%7D">
+                    <img src="https://image.tmdb.org/t/p/original/3LAnyV4dbzYKFDKLmc3NZTD1add.jpg" alt=" nothing">
+                </a>
+            </div>
+
+            <div>
+                <a
+                    href="https://www.netflix.com/signup?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22REGISTRATION_CONTEXT%22%2C%22clcsSessionId%22%3A%22d6fb7d8b-572d-40d9-91e4-005261c982cf%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22signupSimplicity%22%7D%7D%7D">
+                    <img src="https://image.tmdb.org/t/p/original/s5HBKH7hNo8EElJTFQPEDwYgXhG.jpg" alt="">
+                </a>
+            </div>
+
+            <div>
+                <a
+                    href="https://www.netflix.com/signup?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22REGISTRATION_CONTEXT%22%2C%22clcsSessionId%22%3A%22d6fb7d8b-572d-40d9-91e4-005261c982cf%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22signupSimplicity%22%7D%7D%7D">
+                    <img src="https://i.pinimg.com/originals/ae/58/1b/ae581b378149b7cb8e33d1d4634adb0b.jpg" alt="">
+                </a>
+            </div>
+
+            <div>
+                <a
+                    href="https://www.netflix.com/signup?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22REGISTRATION_CONTEXT%22%2C%22clcsSessionId%22%3A%22d6fb7d8b-572d-40d9-91e4-005261c982cf%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22signupSimplicity%22%7D%7D%7D">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.gYPWFgw0NhdUrM2XdY-EWAHaLH?rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="">
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- more -->
+    <div>
+        <div style="background-color: black; color:  rgb(215, 203, 203);  ">
+            <h2 style="color: black;">More reasons to join</h2>
+            <h2 style="color: black;">More reasons to join</h2>
+            <h2 style="color: black;">More reasons to join</h2>
+            <h2 style="color: black;">More reasons to join</h2>
+            <h3 style=" text-align: center;">Ready to watch? Enter your email to create or restart your membership.</h3>
+            <h2 style="color: black;">More reasons to join</h2>
+        </div>
+        <div style="text-align: center; align-items: center; background-color: black;">
+            <input id="input" type="text" placeholder="Email Address"
+                style="height: 40px; width: 550px; background-color: black; border-color: rgb(191, 188, 188); border-radius: 5px; text-shadow: 2px 2px 10px rgb(19, 18, 18); ">
+
+            <!-- get start -->
+            <button
+                style="margin-left: 10px; width: 70px; height: 43px; margin-top: 10px; background-color: rgb(156, 19, 19) ;  color: white; border-radius: 5px; border: none; padding: 5px; cursor: pointer;">Get
+                Start </button>
+        </div>
+    </div>
+
+    <!-- GRID -->
+    <div>
+        <h2 style="color: black; background-color: black; ">.</h2>
+        <h2 style="color: black; background-color: black; ">.</h2>
+        <h2 style="color: black; background-color: black; ">.</h2>
+        <h2 style="color: black; background-color: black; ">.</h2>
+        <h2 style=" color: black;  background-color: black;">
+            <span style="margin-left: 70px; color: rgb(170, 170, 170);">More reasons to join</span>
+        </h2>
+        <h2 style="color: black; background-color: black; ">.</h2>
+        <div class="grid">
+            <div class="card" style="width: 400px; margin-left: 70px; border-radius: 15px; cursor: pointer;">
+                <h3
+                    style="color: rgb(207, 204, 204); padding: 10px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                    Enjoy on your TV</h3>
+                <p style="color: rgb(207, 204, 204); padding: 10px;">Save your favourites easily and always have <br>
+                    something to watch.
+                </p>
+            </div>
+
+            <div class="card" style="width: 400px;  border-radius: 15px; cursor: pointer;">
+                <h3
+                    style="color: rgb(207, 204, 204); padding: 10px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                    Download your shows to watch offline</h3>
+                <p style="color: rgb(207, 204, 204); padding: 10px;">Watch on smart TVs, PlayStation, Xbox, <br>
+                    Chromecast, Apple TV, Blu-ray players and more.</p>
+            </div>
+
+            <div class="card" style="width: 400px; margin-left: 70px;  border-radius: 15px; cursor: pointer;">
+                <h3
+                    style="color: rgb(207, 204, 204); padding: 10px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                    Watch everywhere</h3>
+                <p style="color: rgb(207, 204, 204); padding: 10px;">Stream unlimited movies and TV shows on your<br>
+                    phone, tablet, laptop, and TV.</p>
+            </div>
+            <div class="card" style="width: 400px;  border-radius: 15px; cursor: pointer;">
+                <h3
+                    style="color: rgb(207, 204, 204); padding: 10px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                    Create profiles for kids</h3>
+                <p style="color: rgb(207, 204, 204); padding: 10px;">Send kids on adventures with their favourite
+                    characters in a space made just for them — free with your membership.</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- footer -->
+    <div>
+
+        <h2 style="color: black; background-color: black; ">More reasons to join</h2>
+        <h2 style="color: black; background-color: black;">More reasons to join</h2>
+        <h2 style="color: black; background-color: black;">More reasons to join</h2>
+        <h2 style="color: black; background-color: black;">More reasons to join</h2>
+        <footer style="display: flex; justify-content: center; background-color: black; gap: 30px;">
+            <a href="https://www.facebook.com/">
+                <i class="fa-brands fa-facebook" style="color: rgb(164, 164, 164); cursor:pointer ;"></i>
+            </a>
+
+            <a href="https://x.com/?lang=en-in">
+                <i class="fa-brands fa-twitter" style="color:rgb(164, 164, 164); cursor:pointer ;"></i>
+            </a>
+
+            <a href="https://www.netflix.com/in/">
+                <i class="fa-brands fa-google" style="color: rgb(164, 164, 164); cursor:pointer ;"></i>
+            </a>
+
+            <a href="https://www.instagram.com/">
+                <i class="fa-brands fa-instagram" style="color: rgb(164, 164, 164); cursor:pointer ;"></i>
+            </a>
+
+            <a href="https://www.youtube.com/">
+                <i class="fa-brands fa-youtube" style="color: rgb(164, 164, 164); cursor:pointer ;"> </i>
+            </a>
+
+        </footer>
+
+    </div>
+
+    <!-- MAIL -->
+    <div>
+        <div style="background-color: black; text-align: center;">
+            <h5 style="color: black; background-color: black;">More reasons to join</h5>
+            <h5
+                style="color: rgb(191, 189, 189);; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;cursor:pointer ;">
+                nimya@support.com</h5>
+            <h5 style="color: black; background-color: black;">More reasons to join</h5>
+            <h5 style="color: black; background-color: black;">More reasons to join</h5>
+        </div>
+    </div>
+
+
+      </div>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+
+const Crud = require('../models/crudmodel')
+
+// puthye data kittan createSchool
+const createCrud = async (req, res) => {
+    // datas body name, description, title
+    const { title, description, name } = req.body
+
+    try {
+     
+        const newData = await new Crud({
+            title,
+            description,
+            name
+        })
+        await newData.save()
+
+        res.status(200).json({ msg: "created successfully", data: newData })
+
+    } catch (error) {
+        console.log(error);
+        
+        res.status(500).json({ msg: "server error" })
+
+    }
+}
+
+
+module.exports={createCrud}

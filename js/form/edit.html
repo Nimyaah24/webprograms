@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- fav icon -->
+    <link rel="icon" href="./img/boot1.png">
+    <title>page</title>
+
+    <!-- style -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- boot -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- boot script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+    <!-- font aw -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- nav -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-secondary ">
+        <div class="container-fluid w-75" id="navbar">
+            <!-- img -->
+            <a class="nav-link me-5" href="#"><img src="./img/boot2.webp" alt=""></a>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <!-- content -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Docs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Examples</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Icons</a>
+                    </li>
+
+                    <!-- drop down -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Blog
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- disable -->
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Version</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " href="#"><i class="fa-brands fa-github fa-sm"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fa-brands fa-twitter  fa-sm"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fa-solid fa-link  fa-sm"></i></a>
+                        </li>
+                    </ul>
+
+                    <!-- button -->
+                    <button class="btn btn-outline-warning w-75 ms-4" type="submit"><a href="./register.html"
+                            class="text-decoration-none text-dark">Back</a></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- heding -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid w-75 mt-4" id="navbar">
+            <h5 class=" p-4 w-75">Edit your information</h5>
+        </div>
+    </nav>
+
+
+    <!-- side button -->
+    <div class="row1">
+        <!-- Button trigger modal -->
+        <div class="col-md-2"></div>
+        <div class="col-md-3"></div>
+        <div class="col-md-4">
+            <button type="button" class="btn btn-primary w-75" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Save
+            </button>
+
+
+            <!-- Modal -->
+            <div class="modal fade mt-5" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <div class="modal-body text-center">
+                            SAVE YOUR INFORMATION
+                        </div>
+
+                        <div class="modal-footer d-flex justify-content-center">
+                            <button type="button" class="btn btn-primary " data-bs-dismiss="modal">
+                                <a href="https://getbootstrap.com/docs/5.0/getting-started/introduction/"
+                                    class="text-light text-decoration-none"> Save</a>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="col-md-1"></div>
+
+
+    <div class="row1">
+        <!-- form 1-->
+        <div class="container ">
+            <form class="row  w-75" novalidate>
+
+                <!-- first class -->
+
+                <div class="col-md-1"></div>
+
+                <!-- first input box -->
+                <div class="col-md-6 first mt-5  border ms-4">
+                    <label for="" class="form-label me-4">Name </label>
+                    <input type="text" class="form-control" id="" required>
+
+                    <!-- secont 3 input box -->
+                    <label for="" class="form-label me-4 mt-3">Date of Birth </label>
+                    <div class="second d-flex gap-3 ">
+
+                        <div class="col">
+                            <input type="date" class="form-control">
+                            <!-- <select id="inputState" type="date" class="form-select">
+                                <option selected>Day</option>
+                                <option>1</option>
+                            </select> -->
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-5"></div>
+
+            </form>
+
+            <!-- form 2-->
+
+            <form class="row  w-75 " novalidate>
+
+                <div class="col-md-1"></div>
+
+                <!-- radio button -->
+                <div class="col-md-6 first d-flex mt-5 border gap-2 ms-4">
+
+                    <input type="radio" id="" required class=" ">
+                    <label for="" class="form-label me-3 mt-2">Tax ID </label>
+
+                    <input type="radio" id="" required class="">
+                    <label for="" class="form-label me-4 mt-2">Social Security Number </label>
+
+                    <input type="text" class="form-control radios " id="" required>
+                </div>
+
+                <div class="col-md-5"></div>
+
+            </form>
+
+
+            <!-- form 3-->
+
+            <form class="row  w-75 " novalidate>
+
+                <!-- row 1 -->
+                <div class="col-md-1"></div>
+
+                <!-- country -->
+                <div class="col-md-6 first  mt-5 border ms-4 ">
+
+                    <div class="col1 d-flex gap-3">
+
+                        <div class="col">
+                            <label for="">Citizenship </label>
+                            <select id="inputState" class="form-select">
+                                <option selected></option>
+                                <option>CANADA</option>
+                                <option>INDIA</option>
+                                <option>AUSTRALIA</option>
+                                <option>CHINA</option>
+                                <option>JAPAN/option>
+                                <option>GERMANY</option>
+                                <option>FRANCE</option>
+                                <option>SOUTH AFRICA</option>
+                                <option>SOUTH KOREA</option>
+                                <option>NEPAL</option>
+                            </select>
+                        </div>
+
+
+                        <div class="col">
+                            <label for="">Country</label>
+                            <select id="inputState" class="form-select">
+                                <option selected></option>
+                                <option>CANADIAN</option>
+                                <option>INDIAN</option>
+                                <option>AUSTRALIAN</option>
+                                <option>CHINESE</option>
+                                <option>JAPANESE</option>
+                                <option>GERMAN</option>
+                                <option>FRANCH</option>
+                                <option>SOUTH AFRICAN</option>
+                                <option>SOUTH KOREAN</option>
+                                <option>NEPALI</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <div class="col1  d-flex gap-3 mt-4">
+                        <div class="col">
+                            <label for="">Day Phone </label>
+                            <input type="text" class="form-control" placeholder="xxx-xxx-xxxx">
+                        </div>
+
+
+                        <div class="col">
+                            <label for="">Evening Phone</label>
+                            <input type="text" class="form-control" placeholder="xxx-xxx-xxxx">
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col1  d-flex gap-3 mt-4">
+                        <div class="col">
+                            <label for="">Address Line 1</label>
+                            <input type="text" class="form-control" placeholder="xxx-xxx-xxxx">
+                        </div>
+
+
+                        <div class="col">
+                            <label for="">Address Line 2 </label>
+                            <input type="text" class="form-control" placeholder="xxx-xxx-xxxx">
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col2  d-flex gap-2 mt-4">
+                        <div class="col">
+                            <label for="">City</label>
+                            <input type="text" class="form-control">
+                        </div>
+
+                        <div class="col">
+                            <label for="">State </label>
+                            <select id="inputState" class="form-select">
+                                <option selected></option>
+                                <option>KERALA</option>
+                                <option>ASSAM</option>
+                                <option>GOA</option>
+                                <option>KARNATAKA</option>
+                                <option>PUNJAP</option>
+                                <option>TAMIL NADU</option>
+                                <option>TELANGANA</option>
+                                <option>HIMACHAL PRADESH</option>
+                                <option>NAGALAND</option>
+                                <option>WEST BENGAL</option>
+                            </select>
+                        </div>
+
+                        <div class="col">
+                            <label for="">Zip code</label>
+                            <input type="text" class="form-control">
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-5"></div>
+
+            </form>
+
+            <!-- form 4-->
+
+            <form class="row  w-75" novalidate>
+
+                <div class="col-md-1"></div>
+
+                <!-- radio button -->
+                <div class="col-md-6 first2 d-flex mt-5 border gap-2 ms-4">
+
+                    <input type="radio" id="" required class=" ">
+                    <label for="" class="form-label  mt-2">Backup with holding</label>
+
+                    <input type="radio" id="" required class="">
+                    <label for="" class="form-label  mt-2">I want to reinvest dividends</label>
+                </div>
+
+                <div class="col-md-5"></div>
+
+            </form>
+
+            <!-- form 4 -->
+            <form class="row  w-75  mb-5" novalidate>
+
+                <div class="col-md-1"></div>
+
+                <!-- radio button -->
+                <div class="col-md-6 first d-flex mt-5 border gap-2 ms-4">
+
+                    <input type="radio" id="" required class=" ">
+                    <label for="" class="form-label  mt-2"> +Add optional mailing address</label>
+
+                </div>
+
+                <div class="col-md-5"></div>
+
+            </form>
+        </div>
+
+    </div>
+
+
+    <!-- footer -->
+
+    <div class="footer footer-expand-lg bg-secondary   ">
+
+        <div class="row mt-4">
+            <h6 class="mb-3 mt-4 text-center text-warning">Bootstrap.com</h6>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- script -->
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

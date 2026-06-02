@@ -1,0 +1,9 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+}
+.nav ul {
+    display: flex;
+    gap: 2vh;
+    list-style: none;
+}

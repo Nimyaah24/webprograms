@@ -1,0 +1,11 @@
+#btn {
+background-color: rgb(144, 53, 53);
+color: black;
+width: 100px;
+height: 50px;
+cursor: pointer;
+}
+
+.button{
+text-align: center;
+}

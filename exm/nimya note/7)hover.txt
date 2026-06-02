@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav bar</title>
+
+    <!-- style -->
+    <style>
+       .nav ul {
+            display: flex;
+            gap: 15px;
+            list-style: none;
+            font-size: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        li:hover {
+            color: brown;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="nav">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>services</li>
+            </ul>
+        </div>
+
+    </div>
+</body>
+
+</html>
